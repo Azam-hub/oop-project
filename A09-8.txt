@@ -1,0 +1,17 @@
+A09 | Java 17.0.21.1+2
+Member 8: M.Azam | #case08
+PERSONAL RUN ONLY. Other members' code may still be unfinished.
+
+COPY ONLY THE LABELLED METHODS BELOW
+    // #case08
+    private static void case08() throws Exception {
+        check("INVALID", evaluate(101,100)); // Teacher mark is above the allowed range.
+        check("REVIEW:99", evaluate(99,98)); // Both marks are valid but differ; keep the teacher's mark.
+    }
+
+END OF METHODS
+
+Observed results: case08
+FAIL expected=[INVALID] actual=[REVIEW:101]
+PASS expected=[REVIEW:99] actual=[REVIEW:99]
+Personal checks: PASS 1 | FAIL 1 | IN PROGRESS: check inputs and shared logic with your team.
